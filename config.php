@@ -26,5 +26,6 @@ try {
     );
 
 } catch (PDOException $e) {
-    exit("Database error: " . $e->getMessage());
+    error_log($e->getMessage());
+    exit("Database connection failed. Please try again later.");
 }
